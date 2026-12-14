@@ -51,7 +51,7 @@ const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 $('unlock').onsubmit=async e=>{
  e.preventDefault();let btn=e.target.querySelector('button');btn.disabled=true;btn.textContent='確認ページを開いています…';$('error').textContent='';
  try{
- const data=await fetch('content-692a2b4531f907.bin');if(!data.ok)throw Error('load');const buff=new Uint8Array(await data.arrayBuffer());
+ const data=await fetch('content-0f309b5fc0ce69.bin');if(!data.ok)throw Error('load');const buff=new Uint8Array(await data.arrayBuffer());
  const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode($('key').value.trim()),'PBKDF2',false,['deriveKey']);
  const k=await crypto.subtle.deriveKey({name:'PBKDF2',iterations:600000,hash:'SHA-256',salt:buff.slice(0,16)},secret,{name:'AES-GCM',length:256},false,['decrypt']);
  const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:buff.slice(16,28)},k,buff.slice(28));
