@@ -1,0 +1,64 @@
+<!doctype html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>BeautyStyle｜店舗ページのご確認</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#493b36;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;background:#fcf8f7}button,select,input{font:inherit;color:inherit}button,select{cursor:pointer}button{border:none}button:focus-visible,select:focus-visible,input:focus{outline:2px solid #ad835e;outline-offset:3px}
+[hidden]{display:none!important}#welcome{padding:32px 20px;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 90% 8%,#f5e4e7 0,transparent 54%),linear-gradient(130deg,#fcf9f6,#faf3f4)}form{max-width:472px;width:100%;padding:52px 50px;background:white;text-align:center;box-shadow:0 8px 50px #593c3610;border:1px solid #e5d8ce;border-radius:6px}form img{width:min(210px,78%);height:48px;object-fit:contain}form h1{font:600 23px/1.65 "Yu Mincho",serif;margin:26px 0 20px;letter-spacing:.05em}form h1:after{content:"";display:block;margin:17px auto 0;width:48px;border-bottom:1px solid #b39767}form p{font-size:14px;line-height:1.8;color:#695e5a;margin:20px 0 28px}form label{font-size:13px;display:block;text-align:left;margin:0 0 9px}form input{border:1px solid #d7ccc7;padding:12px;width:100%;font-size:16px;border-radius:4px}form button{display:block;width:100%;margin:16px 0 0;padding:15px;background:#c4465f;color:white;border-radius:4px;font-weight:600}form button:hover{background:#ad3650}form small{display:block;color:#ad3650;margin-top:8px}
+#preview{height:100vh;height:100dvh;display:flex;flex-direction:column}header{background:#432f33;color:white;display:flex;align-items:center;justify-content:center;gap:12px;font-size:13px;flex-shrink:0;padding:7px 15px}header b{font-weight:500;letter-spacing:.05em}select{font-size:14px;max-width:38vw;color:#483b38;background:white;border:0;border-radius:3px;padding:6px 18px 6px 9px;min-height:32px}header button{color:#fff;border:1px solid #ffffff73;border-radius:3px;padding:6px 12px;background:transparent;white-space:nowrap}header span{font-size:12px;color:#fff3ee}
+iframe{flex:1 1 auto;min-height:0;width:100%;border:0;display:block;background:white}dialog{color:inherit;max-width:min(92vw,540px);max-height:84dvh;border:0;padding:28px;border-radius:8px;box-shadow:0 20px 60px #42282b20}dialog::backdrop{background:#30202170}dialog h2{font-size:19px;margin:0 0 15px}dialog p,dialog li,dialog a{font-size:14px;line-height:1.8}dialog a{color:#a13751;overflow-wrap:anywhere}dialog button{padding:10px 30px;color:#fff;background:#c4465f;display:block;margin:22px auto 0;border-radius:4px}dialog ul{padding-left:20px}dialog li{margin:8px 0}dialog code{word-break:break-all;display:block;font-size:14px;max-height:28vh;overflow:auto;background:#faf6f6;padding:15px}
+@media(max-width:810px){header span{display:none}}@media(max-width:610px){form{padding:36px 22px}form h1{font-size:20px}header{gap:6px;padding:6px 7px;justify-content:space-between}header b{font-size:11px;white-space:nowrap}header select{min-width:0;max-width:34%;font-size:13px;flex:1;padding-inline:4px}header button{font-size:12px;padding:7px 8px}}
+</style></head>
+<body>
+<main id="welcome"><form id="unlock"><img src="https://beautystyle.co.jp/bs-home-20261207/assets/logo.svg" alt="BeautyStyle"><h1>店舗ページのご確認</h1><p>全10店舗の修正案をご覧いただけます。<br>本番サイトには反映していません。</p><label for="key">確認用パスワード</label><input id="key" required type="password" autocomplete="current-password"><button type="submit">確認ページを開く　›</button><small role="alert" id="error"></small></form></main>
+<div id="preview" hidden><header><b>確認用</b><select aria-label="店舗" id="branch"></select><select aria-label="確認箇所" id="jump"><option value="hero">ページ上部</option><option value="recommend">イチ押し</option><option value="menu">メニュー</option><option value="pair-menu">ペア料金</option><option value="voice">口コミ</option><option value="flow">当日の流れ</option><option value="analyst">アナリスト</option><option value="faq">よくある質問</option><option value="before-after">印象変化</option><option value="access">アクセス</option><option value="salon">店舗一覧</option></select><button id="info">修正点</button><span>予約・LINEはリンク先の確認のみ</span></header>
+<iframe id="view" title="店舗ページ確認版"></iframe></div>
+<dialog id="changes"><h2>今回の修正点</h2><ul><li>予約ボタンに店舗名を表示し、メニュー一覧では全カテゴリの下の1か所にまとめました。</li><li>PCはメニューを2列で表示し、スマートフォンは説明、注意書き、時間・料金の順にしています。東京本店にはベストカラー診断を追加しました。</li><li>アナリスト名の横に虫眼鏡を表示し、詳細画面のプロフィールと指名予約ボタンを整理しました。</li><li>口コミ、当日の流れ、よくある質問、リンクや注記の見た目を調整しました。</li><li>メイクアップ体験後の印象変化と店舗アクセスを新しいデザインに合わせました。</li></ul><p><b>ご確認いただきたい点</b><br>印象変化の見出しと、タッチアップメイク・コスメ紹介の説明はご確認用の案です。ラッキークーポンは現状を維持しています。</p><button>閉じる</button></dialog>
+<dialog id="link"><h2>リンク先の確認</h2><p id="label"></p><code id="url"></code><p>確認用ページのため、外部の予約画面やLINEには移動しません。</p><button>閉じる</button></dialog>
+<script>
+const $=id=>document.getElementById(id),frame=$('view'),branch=$('branch'),jump=$('jump'),params=new URLSearchParams(location.search);
+let pages,seq=0;
+function updateUrl(){const path=new URL(location.href);path.searchParams.set('store',branch.value);path.searchParams.set('section',jump.value);history.replaceState(null,'',path)}
+function go(where){
+ let w=frame.contentWindow,d=frame.contentDocument;if(!d.body)return;
+ let el=d.getElementById(where);
+ if(where==='pair-menu'){
+   const save=d.querySelector('.w01-saving');if(save){el=save.closest('.menu-category');const btn=el.querySelector('button.accordion-toggle');if(btn?.getAttribute('aria-expanded')==='false')btn.click()}
+ }
+ if(where==='hero'||!el)w.scrollTo({top:0,behavior:'instant'});
+ else w.scrollTo({top:el.getBoundingClientRect().top+w.scrollY-(d.querySelector('.header')?.offsetHeight||0)-8,behavior:'instant'});
+}
+window.reviewStore=(id,where)=>{
+ if(!Object.hasOwn(pages.docs,id))id='tokyo';branch.value=id;
+ jump.value=[...jump.options].some(o=>o.value===where)?where:'hero';updateUrl();
+ const token=++seq;
+ frame.onload=()=>{if(seq===token&&!moved)go(jump.value)};
+ let moved=false;
+ const align=()=>{if(seq!==token||moved)return;const d=frame.contentDocument;if(!d||!d.querySelector('#analyst-grid .profile-trigger')||d.body.dataset.store!==id)return;
+ go(jump.value);moved=true;
+ const w=frame.contentWindow;let touched=false;for(const ev of ['pointerdown','touchstart','wheel','keydown'])w.addEventListener(ev,()=>touched=true,{once:true,passive:true});
+ d.fonts.ready.then(()=>{if(seq===token&&!touched)go(jump.value)});
+ };
+ const s=pages.docs[id].replace('</head>',()=>'<style>'+pages.style+'</style></head>').replace('</body>',()=>'<script>'+pages.app.replaceAll('<'+'/script','<\\/script')+'<\/script></body>');
+ frame.srcdoc=s;
+ let retries=0;const tick=()=>{if(seq!==token||moved||++retries>240)return;align();if(!moved)requestAnimationFrame(tick)};requestAnimationFrame(tick);
+};
+window.reviewLink=(url,label)=>{$('url').textContent=url;$('label').textContent=label;$('link').showModal()};
+$('info').onclick=()=>$('changes').showModal();
+document.querySelectorAll('dialog button').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+branch.onchange=()=>reviewStore(branch.value,jump.value);
+jump.onchange=()=>{updateUrl();go(jump.value)};
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+$('unlock').onsubmit=async e=>{
+ e.preventDefault();let btn=e.target.querySelector('button');btn.disabled=true;btn.textContent='確認ページを開いています…';$('error').textContent='';
+ try{
+ const data=await fetch('content-692a2b4531f907.bin');if(!data.ok)throw Error('load');const buff=new Uint8Array(await data.arrayBuffer());
+ const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode($('key').value.trim()),'PBKDF2',false,['deriveKey']);
+ const k=await crypto.subtle.deriveKey({name:'PBKDF2',iterations:600000,hash:'SHA-256',salt:buff.slice(0,16)},secret,{name:'AES-GCM',length:256},false,['decrypt']);
+ const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:buff.slice(16,28)},k,buff.slice(28));
+ const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));pages=await new Response(stream).json();
+ $('key').value='';window.reviewStores=pages.stores;for(const st of pages.stores)branch.add(new Option(st.name,st.id));
+ $('welcome').hidden=true;$('preview').hidden=false;reviewStore(params.get('store')||'tokyo',params.get('section')||'hero');
+ }catch(err){$('error').textContent=err.name==='OperationError'?'確認用パスワードをご確認ください。':'読み込みに失敗しました。再度お試しください。'}
+ finally{btn.disabled=false;btn.textContent='確認ページを開く　›'}
+}
+</script></body></html>
